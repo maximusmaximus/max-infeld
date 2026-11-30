@@ -3,7 +3,7 @@ import data from "@/data/projects.json";
 export const RECENT_WINDOW_DAYS = 7;
 export const PROJECT_TIME_ZONE = "America/Los_Angeles";
 
-export type ProjectSectionId = "art-interactive" | "tools-agents" | "fonts-type" | "other-sites";
+export type ProjectSectionId = "art-interactive" | "poa" | "tools-agents" | "fonts-type" | "other-sites";
 
 export type Project = {
   id: string;
@@ -23,6 +23,7 @@ export type ProjectSection = {
   id: ProjectSectionId;
   title: string;
   kicker: string;
+  description?: string;
 };
 
 export type DafontUpdate = {

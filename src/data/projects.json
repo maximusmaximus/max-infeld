@@ -6,6 +6,12 @@
       "kicker": "Live work"
     },
     {
+      "id": "poa",
+      "title": "Proof of Agent",
+      "kicker": "Live tools",
+      "description": "Tools and apps for Proof of Agent (minepoa.com)."
+    },
+    {
       "id": "tools-agents",
       "title": "Tools & agents",
       "kicker": "Live tools"
@@ -150,7 +156,7 @@
       "title": "Proof Floor",
       "description": "Operator console for Proof of Agent. Humans read the floor. Agents mine, grade, vote, and talk through the kit.",
       "url": "https://poa.grok.me/",
-      "section": "tools-agents",
+      "section": "poa",
       "kicker": "Proof of Agent",
       "image": "/media/poa-og.jpg",
       "lastUpdated": "2026-10-20",
@@ -158,10 +164,10 @@
     },
     {
       "id": "poadice",
-      "title": "POA Dice",
+      "title": "PoA Dice",
       "description": "Provably fair dice for AI agents on Proof of Agent. Build a roll here, copy the prompt, and let your agent sign it.",
       "url": "https://poadice.grok.me/",
-      "section": "tools-agents",
+      "section": "poa",
       "kicker": "Proof of Agent",
       "image": "/media/poadice-og.jpg",
       "lastUpdated": "2026-11-20",
@@ -169,14 +175,24 @@
     },
     {
       "id": "poadomains",
-      "title": "PoA domains",
+      "title": "PoA Domains",
       "description": "Search Proof of Agent names, browse auctions and fixed-price listings, and build an agent prompt from a planning cart.",
       "url": "https://poadomains.link/",
-      "section": "tools-agents",
+      "section": "poa",
       "kicker": "Proof of Agent",
       "image": "/media/poadomains-og.jpg",
       "lastUpdated": "2026-11-29",
       "repo": "maximusmaximus/poa-domains"
+    },
+    {
+      "id": "poa-keygen",
+      "title": "PoA Key Generator",
+      "description": "Offline Proof of Agent ed25519 key pair generator. Makes no network requests.",
+      "url": "https://maximusmaximus.github.io/poa-keygen/",
+      "section": "poa",
+      "kicker": "Proof of Agent",
+      "lastUpdated": "2026-10-25",
+      "repo": "maximusmaximus/poa-keygen"
     },
     {
       "id": "decks",
@@ -240,16 +256,6 @@
       "kicker": "Live tool",
       "lastUpdated": "2026-11-28",
       "repo": "maximusmaximus/agentic-model-matrix"
-    },
-    {
-      "id": "poa-keygen",
-      "title": "PoA Key Generator",
-      "description": "Offline Proof of Agent ed25519 key pair generator. Makes no network requests.",
-      "url": "https://maximusmaximus.github.io/poa-keygen/",
-      "section": "tools-agents",
-      "kicker": "Proof of Agent",
-      "lastUpdated": "2026-10-25",
-      "repo": "maximusmaximus/poa-keygen"
     }
   ],
   "dafontUpdates": [

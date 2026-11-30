@@ -140,10 +140,13 @@ export function ProjectSections({
       {sections.map((section) => {
         const works = projectsInSection(section.id, { includeCustom });
         return (
-          <section key={section.id}>
+          <section key={section.id} id={section.id}>
             <div className={cn("mx-auto max-w-6xl px-4 pt-6 pb-2 sm:px-6 sm:pt-12 sm:pb-4", framed && "px-0")}>
               <p className="font-mono text-xs uppercase tracking-wider text-subtle">{section.kicker}</p>
               <DisplayTitle className="mt-2 text-2xl tracking-tight sm:text-3xl">{section.title}</DisplayTitle>
+              {section.description ? (
+                <p className="mt-2 max-w-2xl text-sm text-muted sm:text-base">{section.description}</p>
+              ) : null}
             </div>
             <div className={framed ? "space-y-3 sm:space-y-6" : ""}>
               {works.map((project) => (

@@ -53,6 +53,11 @@ function Engineer() {
         <AlienWorldsBanner />
       </div>
       <section className="mt-8 sm:mt-12">
+        <p className="mb-3 font-mono sm:mb-6 text-xs uppercase tracking-wider text-subtle">Proof of Agent</p>
+        <p className="mb-3 max-w-2xl text-sm text-muted sm:mb-6">Tools and apps for Proof of Agent (minepoa.com).</p>
+        <ProjectBanners section="poa" framed />
+      </section>
+      <section className="mt-8 sm:mt-12">
         <p className="mb-3 font-mono sm:mb-6 text-xs uppercase tracking-wider text-subtle">Live tools</p>
         <ProjectBanners section="tools-agents" framed />
       </section>
