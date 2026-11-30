@@ -124,15 +124,25 @@
       "repo": "maximusmaximus/simready-pile"
     },
     {
+      "id": "fallroom",
+      "title": "Fallroom",
+      "description": "A tilting plaster room. Objects fall, pile, and slide.",
+      "url": "https://fall.spray.land/",
+      "section": "art-interactive",
+      "kicker": "Live work",
+      "lastUpdated": "2026-11-29",
+      "repo": "maximusmaximus/fallroom"
+    },
+    {
       "id": "graffiland",
-      "title": "GRAFFILAND",
+      "title": "SPRAY.LAND",
       "description": "Location-bound 3D voxel graffiti. Sculpt on your phone, pin it to a real place on the map, and claim virtual land on Robinhood Chain.",
-      "url": "https://maximusmaximus.github.io/graffiland/",
+      "url": "https://spray.land/",
       "section": "art-interactive",
       "kicker": "Live work",
       "image": "/media/graffiland-og.jpg",
       "cta": "Open the map",
-      "lastUpdated": "2026-11-23",
+      "lastUpdated": "2026-11-29",
       "repo": "maximusmaximus/graffiland"
     },
     {
@@ -165,7 +175,7 @@
       "section": "tools-agents",
       "kicker": "Proof of Agent",
       "image": "/media/poadomains-og.jpg",
-      "lastUpdated": "2026-11-27",
+      "lastUpdated": "2026-11-29",
       "repo": "maximusmaximus/poa-domains"
     },
     {
@@ -208,7 +218,7 @@
       "section": "fonts-type",
       "kicker": "Live catalog",
       "image": "/media/fonts-grok-og.jpg",
-      "lastUpdated": "2026-11-20",
+      "lastUpdated": "2026-11-27",
       "repo": "maximusmaximus/xerographer-fonts",
       "custom": "fonts"
     },
@@ -228,7 +238,7 @@
       "url": "https://maximusmaximus.github.io/agentic-model-matrix/",
       "section": "tools-agents",
       "kicker": "Live tool",
-      "lastUpdated": "2026-11-23",
+      "lastUpdated": "2026-11-28",
       "repo": "maximusmaximus/agentic-model-matrix"
     },
     {
