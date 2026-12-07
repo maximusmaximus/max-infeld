@@ -148,8 +148,19 @@
       "kicker": "Live work",
       "image": "/media/graffiland-og.jpg",
       "cta": "Open the map",
-      "lastUpdated": "2026-11-29",
+      "lastUpdated": "2026-12-06",
       "repo": "maximusmaximus/graffiland"
+    },
+    {
+      "id": "sprayland-brand",
+      "title": "SPRAY.LAND Brand Kit",
+      "description": "Every SPRAY.LAND brand file, separated and ready to use: the Voxel Spray Can logo, the wordmark, lockups, social cards, and print PDFs.",
+      "url": "https://maximusmaximus.github.io/sprayland-brand/",
+      "section": "art-interactive",
+      "kicker": "SPRAY.LAND",
+      "image": "/media/sprayland-brand-og.jpg",
+      "lastUpdated": "2026-12-06",
+      "repo": "maximusmaximus/sprayland-brand"
     },
     {
       "id": "poa",
@@ -181,7 +192,7 @@
       "section": "poa",
       "kicker": "Proof of Agent",
       "image": "/media/poadomains-og.jpg",
-      "lastUpdated": "2026-11-29",
+      "lastUpdated": "2026-12-07",
       "repo": "maximusmaximus/poa-domains"
     },
     {
@@ -191,8 +202,19 @@
       "url": "https://maximusmaximus.github.io/poa-keygen/",
       "section": "poa",
       "kicker": "Proof of Agent",
-      "lastUpdated": "2026-10-25",
+      "lastUpdated": "2026-12-01",
       "repo": "maximusmaximus/poa-keygen"
+    },
+    {
+      "id": "poa-bezel-hex",
+      "title": "POA Bezel Hex",
+      "description": "An interactive walkthrough of the POA Bezel Hex logo, a faceted crystal coin with a hexagonal bezel. CC0 brand kit for Proof of Agent.",
+      "url": "https://maximusmaximus.github.io/poa-logo-bezel-hex/",
+      "section": "poa",
+      "kicker": "Proof of Agent",
+      "image": "/media/poa-bezel-hex-og.jpg",
+      "lastUpdated": "2026-12-04",
+      "repo": "maximusmaximus/poa-logo-bezel-hex"
     },
     {
       "id": "decks",
@@ -234,7 +256,7 @@
       "section": "fonts-type",
       "kicker": "Live catalog",
       "image": "/media/fonts-grok-og.jpg",
-      "lastUpdated": "2026-11-27",
+      "lastUpdated": "2026-12-04",
       "repo": "maximusmaximus/xerographer-fonts",
       "custom": "fonts"
     },
@@ -248,14 +270,46 @@
       "image": "/banners/culty-banner.jpg"
     },
     {
+      "id": "xerographer-publishing",
+      "title": "Xerographer Publishing",
+      "description": "Big square books about type and emoji, written, designed and set by Max Infeld. Free PDF downloads, or printed to order as hardcovers.",
+      "url": "https://maximusmaximus.github.io/xerographer-publishing/",
+      "section": "other-sites",
+      "kicker": "Books",
+      "image": "/media/xerographer-publishing-og.jpg",
+      "lastUpdated": "2026-12-06",
+      "repo": "maximusmaximus/xerographer-publishing"
+    },
+    {
       "id": "agentic-model-matrix",
       "title": "Agentic Model Matrix",
       "description": "CI-automated coding best practices and a 6-stage SDLC model routing matrix, with live source health, stats and change history.",
       "url": "https://maximusmaximus.github.io/agentic-model-matrix/",
       "section": "tools-agents",
       "kicker": "Live tool",
-      "lastUpdated": "2026-11-28",
+      "lastUpdated": "2026-12-06",
       "repo": "maximusmaximus/agentic-model-matrix"
+    },
+    {
+      "id": "conversation-to-product",
+      "title": "Conversation-to-Product",
+      "description": "Turn any planning conversation into a structured product package: paste a meeting transcript and get prioritized workstreams, tooling blueprints, and a share link.",
+      "url": "https://maximusmaximus.github.io/conversation-to-product/",
+      "section": "tools-agents",
+      "kicker": "Live tool",
+      "image": "/media/conversation-to-product-og.jpg",
+      "lastUpdated": "2026-12-05",
+      "repo": "maximusmaximus/conversation-to-product"
+    },
+    {
+      "id": "top-projects-showcase",
+      "title": "Max's latest projects",
+      "description": "A click-through slideshow of Max's latest projects, one per slide, with a link and QR code on each. Everything updates on its own.",
+      "url": "https://maximusmaximus.github.io/top-projects-showcase/",
+      "section": "other-sites",
+      "kicker": "Slideshow",
+      "lastUpdated": "2026-12-06",
+      "repo": "maximusmaximus/top-projects-showcase"
     }
   ],
   "dafontUpdates": [
