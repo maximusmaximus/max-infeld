@@ -130,6 +130,28 @@
       "repo": "maximusmaximus/simready-pile"
     },
     {
+      "id": "xeroemoji-pile",
+      "title": "Xero Emoji Pile",
+      "description": "A physics pile of Xero Emoji. Tilt the phone, drag a face, press More Emojis.",
+      "url": "https://xerostuff.grok.me/",
+      "section": "art-interactive",
+      "kicker": "Live work",
+      "image": "/media/xerostuff-og.jpg",
+      "lastUpdated": "2026-11-10",
+      "repo": "maximusmaximus/xeroemoji-pile"
+    },
+    {
+      "id": "pixelpile",
+      "title": "PIXELS",
+      "description": "Every Pixel Art Atlas model rains into a physics pile. Hold one and it bursts. Tilt the phone and they fall.",
+      "url": "https://pixelpile.grok.me/",
+      "section": "art-interactive",
+      "kicker": "Live work",
+      "image": "/media/pixelpile-og.jpg",
+      "lastUpdated": "2026-11-10",
+      "repo": "maximusmaximus/pixels"
+    },
+    {
       "id": "fallroom",
       "title": "Fallroom",
       "description": "A tilting plaster room. Objects fall, pile, and slide.",

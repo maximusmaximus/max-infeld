@@ -1,3 +1,4 @@
+import { useLayoutEffect, useRef, type ReactNode } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { McclawBanner } from "@/components/mcclaw-banner";
 import { Badge } from "@/components/ui/badge";
@@ -29,6 +30,35 @@ function RecentBadge({ lastUpdated, light }: { lastUpdated?: string; light?: boo
   );
 }
 
+/**
+ * Banner titles are spans (line-height inherits ~1.5), so a long title that wraps to 3+ lines gets
+ * very tall. When that happens, tighten the leading to the site's heading style (0.95).
+ * Titles on 1-2 lines are untouched.
+ */
+function BannerTitle({ children }: { children: ReactNode }) {
+  const ref = useRef<HTMLSpanElement | null>(null);
+  useLayoutEffect(() => {
+    const wrap = ref.current;
+    const el = wrap?.firstElementChild as HTMLElement | null;
+    if (!wrap || !el) return;
+    const run = () => {
+      delete el.dataset.tight;
+      const lh = parseFloat(getComputedStyle(el).lineHeight);
+      if (lh > 0 && el.scrollHeight / lh > 2.5) el.dataset.tight = "";
+    };
+    run();
+    const ro = new ResizeObserver(run);
+    ro.observe(wrap);
+    void document.fonts?.ready?.then(run);
+    return () => ro.disconnect();
+  }, [children]);
+  return (
+    <span ref={ref} className="block w-full min-w-0">
+      {children}
+    </span>
+  );
+}
+
 export function ProjectCard({ project, framed }: { project: Project; framed?: boolean }) {
   if (project.custom === "mcclaw") {
     return <McclawBanner framed={framed} badge={<RecentBadge lastUpdated={project.lastUpdated} light />} />;
@@ -43,7 +73,7 @@ export function ProjectCard({ project, framed }: { project: Project; framed?: bo
       rel="noreferrer"
       data-project-banner={project.id}
       className={cn(
-        "group relative block overflow-hidden bg-black",
+        "group relative grid grid-cols-[minmax(0,1fr)] overflow-hidden bg-black",
         framed ? "rounded-xl border border-border" : "border-t border-border",
       )}
     >
@@ -51,31 +81,33 @@ export function ProjectCard({ project, framed }: { project: Project; framed?: bo
         <img
           src={project.image}
           alt={project.title}
-          className="aspect-[16/10] h-auto w-full max-w-full object-cover sm:aspect-[21/9] lg:aspect-[21/8]"
+          className="col-start-1 row-start-1 aspect-[16/10] h-full w-full max-w-full object-cover sm:aspect-[21/9] lg:aspect-[21/8]"
           width={1200}
           height={630}
         />
       ) : (
-        <span className="block aspect-[16/10] w-full bg-raised sm:aspect-[21/9] lg:aspect-[21/8]" />
+        <span className="col-start-1 row-start-1 block aspect-[16/10] w-full bg-raised sm:aspect-[21/9] lg:aspect-[21/8]" />
       )}
-      <span className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/50 to-black/10" />
-      <span className="@container absolute inset-0 flex flex-col justify-end gap-1.5 px-4 py-4 sm:gap-2 sm:px-8 sm:py-10">
+      <span className="col-start-1 row-start-1 bg-gradient-to-r from-black/85 via-black/50 to-black/10" />
+      <span className="@container relative col-start-1 row-start-1 flex min-w-0 flex-col justify-end gap-1.5 px-4 py-4 sm:gap-2 sm:px-8 sm:py-10">
         <span className="flex flex-wrap items-center gap-2">
           <span className="font-mono text-[10px] uppercase tracking-wider text-white/70 sm:text-xs">
             {project.kicker}
           </span>
           <RecentBadge lastUpdated={project.lastUpdated} light />
         </span>
-        <FitText
-          as="span"
-          className={cn(
-            "max-w-xl text-[clamp(1.25rem,6cqi,var(--text-3xl))] tracking-tight text-white",
-            displayFontClass(project.title),
-          )}
-        >
-          {project.title}
-        </FitText>
-        <span className="line-clamp-2 max-w-xl text-sm font-semibold text-white/90 sm:line-clamp-3 sm:text-base">
+        <BannerTitle>
+          <FitText
+            as="span"
+            className={cn(
+              "max-w-xl text-[clamp(1.25rem,6cqi,var(--text-3xl))] tracking-tight text-white data-[tight]:leading-[0.95]",
+              displayFontClass(project.title),
+            )}
+          >
+            {project.title}
+          </FitText>
+        </BannerTitle>
+        <span className="shrink-0 line-clamp-2 max-w-xl text-sm font-semibold text-white/90 sm:line-clamp-3 sm:text-base">
           {project.description}
         </span>
         {project.cta ? (
