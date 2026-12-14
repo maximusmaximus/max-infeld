@@ -148,8 +148,18 @@
       "kicker": "Live work",
       "image": "/media/graffiland-og.jpg",
       "cta": "Open the map",
-      "lastUpdated": "2026-12-06",
+      "lastUpdated": "2026-12-13",
       "repo": "maximusmaximus/graffiland"
+    },
+    {
+      "id": "torus",
+      "title": "TORUS",
+      "description": "Drop shapes inside a neon glass musical torus, tilt with gravity, and turn it with your thumbs.",
+      "url": "https://torus.grok.me/",
+      "section": "art-interactive",
+      "kicker": "Live work",
+      "lastUpdated": "2026-12-11",
+      "repo": "maximusmaximus/music-torus-instrument"
     },
     {
       "id": "poa",
@@ -170,7 +180,7 @@
       "section": "poa",
       "kicker": "Proof of Agent",
       "image": "/media/poadice-og.jpg",
-      "lastUpdated": "2026-11-20",
+      "lastUpdated": "2026-12-10",
       "repo": "maximusmaximus/poa-dice"
     },
     {
@@ -181,7 +191,7 @@
       "section": "poa",
       "kicker": "Proof of Agent",
       "image": "/media/poadomains-og.jpg",
-      "lastUpdated": "2026-12-07",
+      "lastUpdated": "2026-12-12",
       "repo": "maximusmaximus/poa-domains"
     },
     {
@@ -234,7 +244,7 @@
       "section": "fonts-type",
       "kicker": "Live catalog",
       "image": "/media/fonts-grok-og.jpg",
-      "lastUpdated": "2026-12-04",
+      "lastUpdated": "2026-12-10",
       "repo": "maximusmaximus/xerographer-fonts",
       "custom": "fonts"
     },
@@ -265,8 +275,38 @@
       "url": "https://maximusmaximus.github.io/agentic-model-matrix/",
       "section": "tools-agents",
       "kicker": "Live tool",
-      "lastUpdated": "2026-12-06",
+      "lastUpdated": "2026-12-13",
       "repo": "maximusmaximus/agentic-model-matrix"
+    },
+    {
+      "id": "signature-pad",
+      "title": "Signature Pad",
+      "description": "Draw your signature and save it as a transparent PNG or JPG. Nothing is uploaded.",
+      "url": "https://maximusmaximus.github.io/signature-pad/",
+      "section": "tools-agents",
+      "kicker": "Live tool",
+      "lastUpdated": "2026-12-07",
+      "repo": "maximusmaximus/signature-pad"
+    },
+    {
+      "id": "offline-knowledge-vault",
+      "title": "Offline Knowledge Vault",
+      "description": "Offline knowledge catalog, SQLite FTS5 search, live average update cadence dashboard, offline AI harness, and Windows/macOS/Linux portable drive sync.",
+      "url": "https://maximusmaximus.github.io/offline-knowledge-vault/",
+      "section": "tools-agents",
+      "kicker": "Live tool",
+      "lastUpdated": "2026-12-14",
+      "repo": "maximusmaximus/offline-knowledge-vault"
+    },
+    {
+      "id": "sprayland-agent-kit",
+      "title": "SPRAY.LAND Agent Kit",
+      "description": "Build, preview, audit, and deploy 3D spatial AR experiences on real-world Virtual Lands with 60 auto-synced MCP tools and zero unreviewed uploads.",
+      "url": "https://maximusmaximus.github.io/sprayland-agent-kit/",
+      "section": "tools-agents",
+      "kicker": "Live tool",
+      "lastUpdated": "2026-12-12",
+      "repo": "maximusmaximus/sprayland-agent-kit"
     }
   ],
   "dafontUpdates": [
@@ -449,6 +489,36 @@
       "slug": "circlepixels",
       "url": "https://www.dafont.com/circlepixels.font",
       "published": "2026-11-06"
+    },
+    {
+      "name": "Bent Out",
+      "slug": "bentout",
+      "url": "https://www.dafont.com/bentout.font",
+      "published": "2026-11-10"
+    },
+    {
+      "name": "Squanch",
+      "slug": "squanch",
+      "url": "https://www.dafont.com/squanch.font",
+      "published": "2026-11-10"
+    },
+    {
+      "name": "Astronmica",
+      "slug": "astronmica",
+      "url": "https://www.dafont.com/astronmica.font",
+      "published": "2026-11-10"
+    },
+    {
+      "name": "Mega Bits",
+      "slug": "megabits",
+      "url": "https://www.dafont.com/megabits.font",
+      "published": "2026-11-10"
+    },
+    {
+      "name": "Miswak",
+      "slug": "miswak",
+      "url": "https://www.dafont.com/miswak.font",
+      "published": "2026-11-10"
     }
   ]
 }
