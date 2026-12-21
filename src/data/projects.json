@@ -170,7 +170,7 @@
       "kicker": "Live work",
       "image": "/media/graffiland-og.jpg",
       "cta": "Open the map",
-      "lastUpdated": "2026-12-13",
+      "lastUpdated": "2026-12-18",
       "repo": "maximusmaximus/graffiland"
     },
     {
@@ -182,6 +182,26 @@
       "kicker": "Live work",
       "lastUpdated": "2026-12-11",
       "repo": "maximusmaximus/music-torus-instrument"
+    },
+    {
+      "id": "emberloom",
+      "title": "Emberloom",
+      "description": "Draw a character, give it a voice, and swing it through a painted city at dusk.",
+      "url": "https://maximusmaximus.github.io/emberloom/",
+      "section": "art-interactive",
+      "kicker": "Live work",
+      "lastUpdated": "2026-12-14",
+      "repo": "maximusmaximus/emberloom"
+    },
+    {
+      "id": "ant-colony-gingerbread",
+      "title": "Ant Colony Gingerbread Mansion",
+      "description": "Interactive 3D simulation of four ant species colonies in a cutaway dirt terrarium, devouring a multi-room gingerbread mansion.",
+      "url": "https://maximusmaximus.github.io/ant-colony-gingerbread-mansion-sim/",
+      "section": "art-interactive",
+      "kicker": "Live work",
+      "lastUpdated": "2026-12-15",
+      "repo": "maximusmaximus/ant-colony-gingerbread-mansion-sim"
     },
     {
       "id": "poa",
@@ -202,7 +222,7 @@
       "section": "poa",
       "kicker": "Proof of Agent",
       "image": "/media/poadice-og.jpg",
-      "lastUpdated": "2026-12-10",
+      "lastUpdated": "2026-12-19",
       "repo": "maximusmaximus/poa-dice"
     },
     {
@@ -213,7 +233,7 @@
       "section": "poa",
       "kicker": "Proof of Agent",
       "image": "/media/poadomains-og.jpg",
-      "lastUpdated": "2026-12-12",
+      "lastUpdated": "2026-12-18",
       "repo": "maximusmaximus/poa-domains"
     },
     {
@@ -297,7 +317,7 @@
       "url": "https://maximusmaximus.github.io/agentic-model-matrix/",
       "section": "tools-agents",
       "kicker": "Live tool",
-      "lastUpdated": "2026-12-13",
+      "lastUpdated": "2026-12-21",
       "repo": "maximusmaximus/agentic-model-matrix"
     },
     {
@@ -317,7 +337,7 @@
       "url": "https://maximusmaximus.github.io/offline-knowledge-vault/",
       "section": "tools-agents",
       "kicker": "Live tool",
-      "lastUpdated": "2026-12-14",
+      "lastUpdated": "2026-12-21",
       "repo": "maximusmaximus/offline-knowledge-vault"
     },
     {
@@ -327,8 +347,18 @@
       "url": "https://maximusmaximus.github.io/sprayland-agent-kit/",
       "section": "tools-agents",
       "kicker": "Live tool",
-      "lastUpdated": "2026-12-12",
+      "lastUpdated": "2026-12-15",
       "repo": "maximusmaximus/sprayland-agent-kit"
+    },
+    {
+      "id": "pdoom-aggregate",
+      "title": "P(doom) Aggregate",
+      "description": "Aggregated P(doom) index across human experts, frontier AI models, prediction markets, and calibrated forecasters, with scenario toggles and live charts.",
+      "url": "https://maximusmaximus.github.io/pdoom-aggregate/",
+      "section": "tools-agents",
+      "kicker": "Live tool",
+      "lastUpdated": "2026-12-21",
+      "repo": "maximusmaximus/pdoom-aggregate"
     }
   ],
   "dafontUpdates": [
