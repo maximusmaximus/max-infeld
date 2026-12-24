@@ -158,6 +158,7 @@
       "url": "https://fall.spray.land/",
       "section": "art-interactive",
       "kicker": "Live work",
+      "image": "/media/fallroom-banner.jpg",
       "lastUpdated": "2026-11-29",
       "repo": "maximusmaximus/fallroom"
     },
@@ -180,6 +181,7 @@
       "url": "https://torus.grok.me/",
       "section": "art-interactive",
       "kicker": "Live work",
+      "image": "/media/torus-banner.jpg",
       "lastUpdated": "2026-12-11",
       "repo": "maximusmaximus/music-torus-instrument"
     },
@@ -190,6 +192,7 @@
       "url": "https://maximusmaximus.github.io/emberloom/",
       "section": "art-interactive",
       "kicker": "Live work",
+      "image": "/media/emberloom-banner.jpg",
       "lastUpdated": "2026-12-14",
       "repo": "maximusmaximus/emberloom"
     },
@@ -200,6 +203,7 @@
       "url": "https://maximusmaximus.github.io/ant-colony-gingerbread-mansion-sim/",
       "section": "art-interactive",
       "kicker": "Live work",
+      "image": "/media/ant-colony-gingerbread-banner.jpg",
       "lastUpdated": "2026-12-15",
       "repo": "maximusmaximus/ant-colony-gingerbread-mansion-sim"
     },
@@ -243,6 +247,7 @@
       "url": "https://maximusmaximus.github.io/poa-keygen/",
       "section": "poa",
       "kicker": "Proof of Agent",
+      "image": "/media/poa-keygen-banner.jpg",
       "lastUpdated": "2026-12-01",
       "repo": "maximusmaximus/poa-keygen"
     },
@@ -317,6 +322,7 @@
       "url": "https://maximusmaximus.github.io/agentic-model-matrix/",
       "section": "tools-agents",
       "kicker": "Live tool",
+      "image": "/media/agentic-model-matrix-banner.jpg",
       "lastUpdated": "2026-12-21",
       "repo": "maximusmaximus/agentic-model-matrix"
     },
@@ -327,6 +333,7 @@
       "url": "https://maximusmaximus.github.io/signature-pad/",
       "section": "tools-agents",
       "kicker": "Live tool",
+      "image": "/media/signature-pad-banner.jpg",
       "lastUpdated": "2026-12-07",
       "repo": "maximusmaximus/signature-pad"
     },
@@ -337,6 +344,7 @@
       "url": "https://maximusmaximus.github.io/offline-knowledge-vault/",
       "section": "tools-agents",
       "kicker": "Live tool",
+      "image": "/media/offline-knowledge-vault-banner.jpg",
       "lastUpdated": "2026-12-21",
       "repo": "maximusmaximus/offline-knowledge-vault"
     },
@@ -347,6 +355,7 @@
       "url": "https://maximusmaximus.github.io/sprayland-agent-kit/",
       "section": "tools-agents",
       "kicker": "Live tool",
+      "image": "/media/sprayland-agent-kit-banner.jpg",
       "lastUpdated": "2026-12-15",
       "repo": "maximusmaximus/sprayland-agent-kit"
     },
@@ -357,6 +366,7 @@
       "url": "https://maximusmaximus.github.io/pdoom-aggregate/",
       "section": "tools-agents",
       "kicker": "Live tool",
+      "image": "/media/pdoom-aggregate-banner.jpg",
       "lastUpdated": "2026-12-21",
       "repo": "maximusmaximus/pdoom-aggregate"
     }
